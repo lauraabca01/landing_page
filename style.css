@@ -43,7 +43,16 @@ body{
     color: #1F2937;
     font-weight: 300;
     font-size: 36px;
-    padding: 0 200px;
+    padding: 100px 200px;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+}
+
+.author{
+    align-self: flex-end;
+    font-size: 30px;
+    font-weight: bold;
 }
 
 button{
@@ -73,7 +82,7 @@ button{
 }
 
 .info{
-    padding: 0 200px;
+    padding: 50px 200px;
     text-align: center;
     align-items: center;
     display: flex;
@@ -108,4 +117,25 @@ button{
     flex-direction: column;
     align-items: center;
     width: 150px;
+    flex: 0 1 auto;
+}
+
+.action{
+    padding: 200px;
+}
+
+.azul{
+    background-color: rgb(28, 170, 226);
+    padding: 50px ;
+    border-radius: 30px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.azul button{
+    background-color: rgb(28, 170, 226);
+    width: 100px;
+    border: 2px solid white;
 }
