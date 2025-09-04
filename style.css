@@ -16,7 +16,7 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 100px;
+    padding: 20px 200px;
 
 }
 
@@ -29,7 +29,12 @@ body{
 
 
 .intro{
-    background-color: #1F2937;   
+    background-color: #1F2937;  
+    display: flex; 
+    padding: 30px 200px;
+    justify-content: space-between;
+    color: white;
+    gap: 30px;
 }
 
 .quote{
@@ -37,4 +42,30 @@ body{
     color: #1F2937;
     font-weight: 300;
     font-size: 36px;
+}
+
+button{
+    background-color: rgb(72, 138, 214);
+    color: white;
+    padding: 8px 13px;
+    border-radius: 5px;
+    margin: 25px 0;
+}
+
+.intro h1{
+    font-weight: 900;
+    font-size: 48px;
+}
+
+.intro p{
+    font-size: 18px;
+}
+
+.img{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 200px;
 }
