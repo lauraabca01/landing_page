@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     border: 0;
+    font-family: Roboto;
 }
 
 body{
@@ -42,6 +43,7 @@ body{
     color: #1F2937;
     font-weight: 300;
     font-size: 36px;
+    padding: 0 200px;
 }
 
 button{
@@ -68,4 +70,42 @@ button{
     align-items: center;
     width: 400px;
     height: 200px;
+}
+
+.info{
+    padding: 0 200px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    display: flex;
+    width: 1000px;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.caja{
+    border: 3px solid blue;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    flex: 0 1 auto;
+    margin-bottom: 15px;
+}
+
+.info h1{
+    padding: 30px;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.infor{
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
 }
